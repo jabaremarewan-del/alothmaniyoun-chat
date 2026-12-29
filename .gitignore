@@ -4,6 +4,7 @@ android/assets/www/
 android/alothmaniyoun.jks
 server/data/
 *.apk
+!downloads/*.apk
 *.idsig
 *.log
 .DS_Store
