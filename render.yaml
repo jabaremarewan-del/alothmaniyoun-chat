@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: alothmaniyoun-chat
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: echo "No external dependencies needed"
+    startCommand: node server/server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: OWNER_PIN
+        sync: false
+      - key: DATA_DIR
+        value: ./server/data
+      - key: MAX_UPLOAD_MB
+        value: "15"

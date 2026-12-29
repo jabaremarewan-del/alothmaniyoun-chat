@@ -1,0 +1,11 @@
+# Build artifacts & local runtime data
+android/.build/
+android/assets/www/
+android/alothmaniyoun.jks
+server/data/
+*.apk
+*.idsig
+*.log
+.DS_Store
+node_modules/
+.env
